@@ -17,6 +17,8 @@ Botarium was created by Terrarium Earth, CodexAdrian, ThatGravyBoat, and Alex Ni
 
 Port source: [JustHari01/Botarium-1.21.1-Fabric-Port](https://github.com/JustHari01/Botarium-1.21.1-Fabric-Port)
 
+Project icon: [512×512 PNG](project-icon-512.png), with the same icon included in the mod JAR.
+
 ## Build
 
 Run `gradlew :fabric:remapJar` with a Java 21 JDK. The distributable JAR is written to `fabric/build/libs/`.

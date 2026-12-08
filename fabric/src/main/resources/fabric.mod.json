@@ -18,6 +18,7 @@
         "issues": "https://github.com/JustHari01/Botarium-1.21.1-Fabric-Port/issues"
     },
     "license": "MIT",
+    "icon": "icon.png",
     "environment": "*",
     "entrypoints": {
         "main": [
