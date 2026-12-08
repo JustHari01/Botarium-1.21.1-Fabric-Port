@@ -11,4 +11,6 @@ tasks.jar {
 
 dependencies {
     modCompileOnly(group = "tech.thatgravyboat", name = "commonats", version = "1.0")
+    val fabricLoaderVersion: String by rootProject
+    modCompileOnly(group = "net.fabricmc", name = "fabric-loader", version = fabricLoaderVersion)
 }
