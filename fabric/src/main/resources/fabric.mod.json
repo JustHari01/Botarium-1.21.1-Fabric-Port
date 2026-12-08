@@ -1,0 +1,38 @@
+{
+    "schemaVersion": 1,
+    "id": "botarium",
+    "version": "${version}",
+    "name": "Botarium (Unofficial Fabric Port)",
+    "description": "Unofficial 1.21.1 Fabric port of the Botarium cross-platform storage API.",
+    "authors": [
+        "CodexAdrian",
+        "JustHari01 (1.21.1 Fabric port)"
+    ],
+    "contributors": [
+        "ThatGravyBoat",
+        "Alex Nijjar"
+    ],
+    "contact": {
+        "website": "https://github.com/JustHari01/Botarium-1.21.1-Fabric-Port",
+        "repo": "https://github.com/JustHari01/Botarium-1.21.1-Fabric-Port",
+        "issues": "https://github.com/JustHari01/Botarium-1.21.1-Fabric-Port/issues"
+    },
+    "license": "MIT",
+    "environment": "*",
+    "entrypoints": {
+        "main": [
+            "earth.terrarium.botarium.fabric.BotariumFabric"
+        ],
+        "client": [
+            "earth.terrarium.botarium.fabric.BotariumFabricClient"
+        ]
+    },
+    "mixins": [
+        "botarium.fabric.mixins.json"
+    ],
+    "depends": {
+        "fabric-loader": ">=0.15.11",
+        "fabric-api": "*",
+        "minecraft": "1.21.1"
+    }
+}
