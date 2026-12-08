@@ -87,6 +87,11 @@ subprojects {
 
     tasks.jar {
         archiveClassifier.set("dev")
+        if (!isCommon) {
+            from(rootProject.file("LICENSE.md")) {
+                into("META-INF")
+            }
+        }
     }
 
     tasks.named<RemapJarTask>("remapJar") {

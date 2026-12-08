@@ -13,7 +13,7 @@ Install this library on the client and server when a dependent mod requires it.
 
 ## Attribution and license
 
-Botarium was created by Terrarium Earth, CodexAdrian, ThatGravyBoat, and Alex Nijjar. This port is based on the MIT-licensed [upstream source](https://github.com/terrarium-earth/Botarium/tree/1.20.1) at commit `c9568ec4601dc07095e36eaaf42d77687cd2b639`. The upstream MIT license and copyright notice are retained in `LICENSE.md`. This unofficial port is independent and is not affiliated with or endorsed by the original authors.
+Botarium was created by Terrarium Earth, CodexAdrian, ThatGravyBoat, and Alex Nijjar. This port is based on the MIT-licensed [upstream source](https://github.com/terrarium-earth/Botarium/tree/1.20.1) at commit `c9568ec4601dc07095e36eaaf42d77687cd2b639`. The upstream MIT license and copyright notice are retained in `LICENSE.md` and included in the distributable JAR as `META-INF/LICENSE.md`. This unofficial port is independent and is not affiliated with or endorsed by the original authors.
 
 Port source: [JustHari01/Botarium-1.21.1-Fabric-Port](https://github.com/JustHari01/Botarium-1.21.1-Fabric-Port)
 
