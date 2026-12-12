@@ -23,4 +23,4 @@ Project icon: [512×512 PNG](project-icon-512.png), with the same icon included 
 
 Run `gradlew :fabric:remapJar` with a Java 21 JDK. The distributable JAR is written to `fabric/build/libs/`.
 
-AI assistance was used to adapt the source code for Minecraft 1.21.1 and prepare this port's documentation.
+AI assistance was used to adapt the source code for Minecraft 1.21.1, create the custom project icon, and prepare this port's documentation.
